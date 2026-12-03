@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-01T22:38:32+00:00",
+  "updated_at": "2026-12-03T03:49:17+00:00",
   "username": "comoprint",
   "profile_url": "https://www.instagram.com/comoprint/",
   "items": [
+    {
+      "id": "18142364869711412",
+      "type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgafK1vskqg/",
+      "image": "img/18142364869711412.webp",
+      "caption": "🎄 C’est parti pour 24 jours d’impression chez Comoprint ! 🎅 En décembre, on ne ralentit pas… bien au contraire ! 🚀 On a décidé de vous…",
+      "timestamp": "2026-12-01T17:12:30+0000"
+    },
     {
       "id": "17997279183058775",
       "type": "CAROUSEL_ALBUM",
@@ -42,14 +50,6 @@
       "image": "img/17956816032275894.webp",
       "caption": "🎬 Aujourd’hui, on vous présente le montage d’un roll-up dans son entièreté ! Du montage au résultat final, on vous dévoile toutes les…",
       "timestamp": "2026-11-05T15:30:22+0000"
-    },
-    {
-      "id": "17906113746605514",
-      "type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DfUMB85t8ba/",
-      "image": "img/17906113746605514.webp",
-      "caption": "🖤 Le BLACK FRIDAY débarque chez Comoprint ! 🖤 🎉 En ce mois de novembre, profitez de -20 % sur TOUT le site Comoprint ! C’est le moment…",
-      "timestamp": "2026-11-04T09:58:29+0000"
     }
   ]
 }
