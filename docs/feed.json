@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-03T03:49:17+00:00",
+  "updated_at": "2026-12-04T05:13:41+00:00",
   "username": "comoprint",
   "profile_url": "https://www.instagram.com/comoprint/",
   "items": [
+    {
+      "id": "17875261698646720",
+      "type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/Dgc5H8dMdzz/",
+      "image": "img/17875261698646720.webp",
+      "caption": "🎄✨ Faites briller votre vitrine pour les fêtes de fin d’année ! La vitrophanie et la décoration de vitrine sont idéales pour attirer les…",
+      "timestamp": "2026-12-02T15:37:33+0000"
+    },
     {
       "id": "18142364869711412",
       "type": "VIDEO",
@@ -42,14 +50,6 @@
       "image": "img/18146891455588574.webp",
       "caption": "🖤 BLACK FRIDAY CHEZ COMOPRINT ! 🖤 C’est le moment de booster votre communication ! 🚀 Profitez de -20% SUR TOUT LE SITE INTERNET 🎉 Roll-up,…",
       "timestamp": "2026-11-12T14:04:34+0000"
-    },
-    {
-      "id": "17956816032275894",
-      "type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DfXW1qUs79A/",
-      "image": "img/17956816032275894.webp",
-      "caption": "🎬 Aujourd’hui, on vous présente le montage d’un roll-up dans son entièreté ! Du montage au résultat final, on vous dévoile toutes les…",
-      "timestamp": "2026-11-05T15:30:22+0000"
     }
   ]
 }
