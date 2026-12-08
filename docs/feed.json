@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-07T15:20:21+00:00",
+  "updated_at": "2026-12-08T15:29:45+00:00",
   "username": "comoprint",
   "profile_url": "https://www.instagram.com/comoprint/",
   "items": [
+    {
+      "id": "18134673913703094",
+      "type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DgpeXq4jcjD/",
+      "image": "img/18134673913703094.webp",
+      "caption": "🖨️ Le dictionnaire de l’imprimeur débarque chez Comoprint ! BAT, façonnage, pelliculage, fond perdu… Vous avez sûrement déjà entendu ces…",
+      "timestamp": "2026-12-07T12:53:33+0000"
+    },
+    {
+      "id": "18253295659314302",
+      "type": "VIDEO",
+      "permalink": "https://www.instagram.com/reel/DgpSB1ENXyw/",
+      "image": "img/18253295659314302.webp",
+      "caption": "Qui sera le plus rapide pour emballer nos box personnalisées ? 🎁 Pour les fêtes de fin d’année, faites la différence avec nos box…",
+      "timestamp": "2026-12-07T11:06:16+0000"
+    },
     {
       "id": "18122815196055002",
       "type": "CAROUSEL_ALBUM",
@@ -34,22 +50,6 @@
       "image": "img/17875261698646720.webp",
       "caption": "🎄✨ Faites briller votre vitrine pour les fêtes de fin d’année ! La vitrophanie et la décoration de vitrine sont idéales pour attirer les…",
       "timestamp": "2026-12-02T15:37:33+0000"
-    },
-    {
-      "id": "18142364869711412",
-      "type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/DgafK1vskqg/",
-      "image": "img/18142364869711412.webp",
-      "caption": "🎄 C’est parti pour 24 jours d’impression chez Comoprint ! 🎅 En décembre, on ne ralentit pas… bien au contraire ! 🚀 On a décidé de vous…",
-      "timestamp": "2026-12-01T17:12:30+0000"
-    },
-    {
-      "id": "17997279183058775",
-      "type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgNa7QBkXcq/",
-      "image": "img/17997279183058775.webp",
-      "caption": "📸 Aujourd’hui, l’équipe Comoprint s’est prise en photo avec des photobooths… et on a visiblement quelques talents cachés devant l’objectif…",
-      "timestamp": "2026-11-26T15:24:43+0000"
     }
   ]
 }
