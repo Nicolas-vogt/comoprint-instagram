@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-14T20:52:53+00:00",
+  "updated_at": "2026-12-16T00:22:26+00:00",
   "username": "comoprint",
   "profile_url": "https://www.instagram.com/comoprint/",
   "items": [
+    {
+      "id": "18168206392500421",
+      "type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/Dg8BNPEjaPh/",
+      "image": "img/18168206392500421.webp",
+      "caption": "🎄 Oups, vous avez oublié de commander vos supports de communication pour les fêtes ? Pas de panique ! Avec Comoprint, profitez de nos…",
+      "timestamp": "2026-12-14T17:44:17+0000"
+    },
     {
       "id": "18411521902203876",
       "type": "VIDEO",
@@ -42,14 +50,6 @@
       "image": "img/18100633913148290.webp",
       "caption": "En décembre, on vous fait découvrir les bases du print ! 🎄🖨️ Dans cette vidéo, découvrez 3 choses à savoir sur le grand format pour mieux…",
       "timestamp": "2026-12-08T15:23:38+0000"
-    },
-    {
-      "id": "18134673913703094",
-      "type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DgpeXq4jcjD/",
-      "image": "img/18134673913703094.webp",
-      "caption": "🖨️ Le dictionnaire de l’imprimeur débarque chez Comoprint ! BAT, façonnage, pelliculage, fond perdu… Vous avez sûrement déjà entendu ces…",
-      "timestamp": "2026-12-07T12:53:33+0000"
     }
   ]
 }
