@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-17T10:57:37+00:00",
+  "updated_at": "2026-12-18T10:32:44+00:00",
   "username": "comoprint",
   "profile_url": "https://www.instagram.com/comoprint/",
   "items": [
+    {
+      "id": "17960698311326718",
+      "type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DhDlzRHjThR/",
+      "image": "img/17960698311326718.webp",
+      "caption": "Découvrez les produits préférés de nos clients dans ce carrousel ! ✨ Chez Comoprint, on sait comment vous faire plaisir avec des produits…",
+      "timestamp": "2026-12-17T16:18:44+0000"
+    },
     {
       "id": "18119369944857664",
       "type": "VIDEO",
@@ -42,14 +50,6 @@
       "image": "img/17979279063156151.webp",
       "caption": "🎬 ATTENTE VS RÉALITÉ : l’impression chez Comoprint ! 🖨️😂 Non, non… une impression ne dure pas seulement 10 secondes ! Chez Comoprint, on…",
       "timestamp": "2026-12-12T08:57:30+0000"
-    },
-    {
-      "id": "18223708858351675",
-      "type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dgxff_lNd6k/",
-      "image": "img/18223708858351675.webp",
-      "caption": "🎁 Un emballage qui vous ressemble ! Découvrez notre papier cadeau personnalisé Comoprint et toutes les possibilités de personnalisation…",
-      "timestamp": "2026-12-10T15:38:43+0000"
     }
   ]
 }
