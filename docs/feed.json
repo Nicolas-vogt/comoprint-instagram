@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-18T10:32:44+00:00",
+  "updated_at": "2026-12-19T10:01:53+00:00",
   "username": "comoprint",
   "profile_url": "https://www.instagram.com/comoprint/",
   "items": [
+    {
+      "id": "18124152668074507",
+      "type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DhF_CB-jdkp/",
+      "image": "img/18124152668074507.webp",
+      "caption": "📢 Voyez les choses en GRAND avec Comoprint ! 🤩 Un micro géant, un téléphone géant ou encore une création XXL ? Donnez vie à vos idées avec…",
+      "timestamp": "2026-12-18T14:37:41+0000"
+    },
     {
       "id": "17960698311326718",
       "type": "CAROUSEL_ALBUM",
@@ -42,14 +50,6 @@
       "image": "img/18411521902203876.webp",
       "caption": "🚨 3 erreurs à éviter pour réussir vos impressions ! 🖨️ Un fichier mal préparé peut vite nuire à la qualité de vos impressions… Mais pas de…",
       "timestamp": "2026-12-13T09:08:36+0000"
-    },
-    {
-      "id": "17979279063156151",
-      "type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dg17LxvNq2z/",
-      "image": "img/17979279063156151.webp",
-      "caption": "🎬 ATTENTE VS RÉALITÉ : l’impression chez Comoprint ! 🖨️😂 Non, non… une impression ne dure pas seulement 10 secondes ! Chez Comoprint, on…",
-      "timestamp": "2026-12-12T08:57:30+0000"
     }
   ]
 }
