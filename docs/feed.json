@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-19T10:01:53+00:00",
+  "updated_at": "2026-12-20T10:08:31+00:00",
   "username": "comoprint",
   "profile_url": "https://www.instagram.com/comoprint/",
   "items": [
+    {
+      "id": "17956269345053471",
+      "type": "IMAGE",
+      "permalink": "https://www.instagram.com/p/DhH5xDTtibs/",
+      "image": "img/17956269345053471.webp",
+      "caption": "🎄 FERMETURE DE FIN D’ANNÉE – COMOPRINT 🎄 ✨ Les fêtes de fin d’année approchent, et toute l’équipe COMOPRINT s’apprête à prendre une petite…",
+      "timestamp": "2026-12-19T08:31:05+0000"
+    },
     {
       "id": "18124152668074507",
       "type": "CAROUSEL_ALBUM",
@@ -42,14 +50,6 @@
       "image": "img/18168206392500421.webp",
       "caption": "🎄 Oups, vous avez oublié de commander vos supports de communication pour les fêtes ? Pas de panique ! Avec Comoprint, profitez de nos…",
       "timestamp": "2026-12-14T17:44:17+0000"
-    },
-    {
-      "id": "18411521902203876",
-      "type": "VIDEO",
-      "permalink": "https://www.instagram.com/reel/Dg4hW26NWRn/",
-      "image": "img/18411521902203876.webp",
-      "caption": "🚨 3 erreurs à éviter pour réussir vos impressions ! 🖨️ Un fichier mal préparé peut vite nuire à la qualité de vos impressions… Mais pas de…",
-      "timestamp": "2026-12-13T09:08:36+0000"
     }
   ]
 }
