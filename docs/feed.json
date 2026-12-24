@@ -1,8 +1,16 @@
 {
-  "updated_at": "2026-12-23T11:28:29+00:00",
+  "updated_at": "2026-12-24T11:28:26+00:00",
   "username": "comoprint",
   "profile_url": "https://www.instagram.com/comoprint/",
   "items": [
+    {
+      "id": "18142501303637592",
+      "type": "CAROUSEL_ALBUM",
+      "permalink": "https://www.instagram.com/p/DhS2DPrCCC9/",
+      "image": "img/18142501303637592.webp",
+      "caption": "🎄Toute l’équipe Comoprint vous souhaite de belles fêtes ! 🎁 Une année remplie de projets, de créativité et de belles réalisations qui…",
+      "timestamp": "2026-12-23T14:29:20+0000"
+    },
     {
       "id": "18214917355374679",
       "type": "VIDEO",
@@ -42,14 +50,6 @@
       "image": "img/18124152668074507.webp",
       "caption": "📢 Voyez les choses en GRAND avec Comoprint ! 🤩 Un micro géant, un téléphone géant ou encore une création XXL ? Donnez vie à vos idées avec…",
       "timestamp": "2026-12-18T14:37:41+0000"
-    },
-    {
-      "id": "17960698311326718",
-      "type": "CAROUSEL_ALBUM",
-      "permalink": "https://www.instagram.com/p/DhDlzRHjThR/",
-      "image": "img/17960698311326718.webp",
-      "caption": "Découvrez les produits préférés de nos clients dans ce carrousel ! ✨ Chez Comoprint, on sait comment vous faire plaisir avec des produits…",
-      "timestamp": "2026-12-17T16:18:44+0000"
     }
   ]
 }
